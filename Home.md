@@ -4,8 +4,8 @@ Welcome to the rislab-demo wiki!
 
 Install instructions:
 * [Install GAMS and MADARA](https://github.com/jredmondson/gams/wiki/GAMS-Installation#linux-build-scripts)
-* Clone this repo: > git clone https://github.com/jredmondson/rislab-demo.git rislab
-* Build: > rislab/action.sh compile
+* Clone this repo: ``git clone https://github.com/jredmondson/rislab-demo.git rislab``
+* Build: ``rislab/action.sh compile``
 
 Run instructions:
 * rislab/bin/custom_controller  (see -h or --help for more options)
