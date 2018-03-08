@@ -14,8 +14,8 @@ Documentation:
 * Automatically generated if you use prereqs on action.sh to install doxyxgen and graphviz (can stop using prereqs after that)
 * To clone the docs repo: ``git clone -b gh-pages --single-branch https://github.com/jredmondson/rislab-demo.git rslab-ghpages``
 * To modify the docs repo:<br>
-``cp -r rislab/docs/rislab/html/* rislab-ghpages
-cd rislab-ghpages
-git add *
-git commit -m "* Updated documentation for <whatever you updated>"
+``cp -r rislab/docs/rislab/html/* rislab-ghpages<br>
+cd rislab-ghpages<br>
+git add *<br>
+git commit -m "* Updated documentation for <whatever you updated>"<br>
 git push``
